@@ -1,7 +1,8 @@
 # more mining のwikiにようこそ!!
 
 ここではmore miningのあれこれについて解説していきます。  
-詳しい解説はサイドバーから飛んでいただけると助かります  
+詳しい解説はサイドバーから飛んでいただけると助かります。  
+現行バージョン β 0.4.3  
 
 ### 各種リンク
 twitter:https://twitter.com/truepaaking  
